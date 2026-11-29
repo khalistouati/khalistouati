@@ -3,7 +3,7 @@
 Second-year computer science student at IUT Annecy (France), on the data track. I build databases, query them and turn the results into reports people can act on.
 
 - **Currently:** a school project with a team of 5, a sales website for BMW Motorrad (Laravel, PostgreSQL), run with Scrum.
-- **Looking for:** an 8 to 10-week internship from April 2027, ideally in data or business intelligence.
+- **Looking for:** an 8 to 10-week internship from April 2027 in IT: software development, data or information systems.
 
 ## Tools
 
