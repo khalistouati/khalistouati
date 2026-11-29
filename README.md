@@ -11,7 +11,7 @@ SQL (PostgreSQL), Excel, Power BI, C# / .NET, Python, PHP, JavaScript, Git, Linu
 
 ## Selected work
 
-My projects are presented in my online portfolio (link coming soon).
+My CV and projects are presented in my online portfolio: [51.83.36.122/~toukha/portfolio](http://51.83.36.122/~toukha/portfolio/) (source code in [portfolio](https://github.com/khalistouati/portfolio)).
 
 ## Contact
 
